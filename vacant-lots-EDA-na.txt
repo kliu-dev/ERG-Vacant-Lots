@@ -1,0 +1,846 @@
+OHARE - NUMBER OF ROWS: 0
+Empty DataFrame
+Columns: [ID, PIN, Address, MANAGEMENT, Property Status, Date of Acquisition, Date of Disposition, Sales Status, Sale Offering Status, Sale Offering Reason, SQFT, SQFT (CITY), LAND VALUE, Ward, Community Area Number, COMMUNITY, Zoning Classification, Zip Code, Last Update, Application Use, Grouped Parcels, Application Deadline, Offer Round, Application URL, X Coordinate, Y Coordinate, Latitude, Longitude, Location, VALUE PER SQFT]
+Index: []
+
+[0 rows x 30 columns]
+================================================================================
+EDISON PARK - NUMBER OF ROWS: 0
+Empty DataFrame
+Columns: [ID, PIN, Address, MANAGEMENT, Property Status, Date of Acquisition, Date of Disposition, Sales Status, Sale Offering Status, Sale Offering Reason, SQFT, SQFT (CITY), LAND VALUE, Ward, Community Area Number, COMMUNITY, Zoning Classification, Zip Code, Last Update, Application Use, Grouped Parcels, Application Deadline, Offer Round, Application URL, X Coordinate, Y Coordinate, Latitude, Longitude, Location, VALUE PER SQFT]
+Index: []
+
+[0 rows x 30 columns]
+================================================================================
+NORWOOD PARK - NUMBER OF ROWS: 7
+          ID                 PIN               Address MANAGEMENT  \
+3750   69879  12-01-105-091-0000           6226 OZANAM        NaN   
+8037   66128  13-06-118-009-0000  6077 N NORTHWEST HWY        2FM   
+13706  65996  12-12-201-004-0000      5424 N OKETO AVE        2FM   
+15117  66149  12-11-202-065-0000  8333 W CATHERINE AVE        2FM   
+16120   7455  13-07-232-024-0000    6455 W HIGGINS AVE        2FM   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+3750    Owned by City          02/20/2020                 NaN          NaN   
+8037    Owned by City                 NaN                 NaN          NaN   
+13706   Owned by City                 NaN                 NaN          NaN   
+15117   Owned by City                 NaN                 NaN          NaN   
+16120   Owned by City                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+3750                   NaN                  NaN  ...              NaN   
+8037                   NaN                  NaN  ...              NaN   
+13706                  NaN                  NaN  ...              NaN   
+15117                  NaN                  NaN  ...              NaN   
+16120                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+3750                    NaN          NaN              NaN   1123442.530   
+8037                    NaN          NaN              NaN   1129808.549   
+13706                   NaN          NaN              NaN   1125893.964   
+15117                   NaN          NaN              NaN   1119441.610   
+16120                   NaN          NaN              NaN   1132032.198   
+
+      Y Coordinate   Latitude  Longitude  \
+3750   1940773.400  41.993873 -87.821293   
+8037   1940145.365  41.992043 -87.797890   
+13706  1935192.026  41.978516 -87.812401   
+15117  1934602.007  41.977003 -87.836143   
+16120  1934549.456  41.976649 -87.789842   
+
+                                      Location VALUE PER SQFT  
+3750   (41.99387297423313, -87.82129339248843)            NaN  
+8037       (41.992042747474, -87.797890480023)            NaN  
+13706   (41.97851654145404, -87.8124006690127)            NaN  
+15117  (41.97700268524337, -87.83614259639364)            NaN  
+16120  (41.97664861363535, -87.78984166433577)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+DUNNING - NUMBER OF ROWS: 8
+         ID                 PIN              Address MANAGEMENT  \
+2403  65712  13-18-409-066-0000  6601 W MONTROSE AVE        2FM   
+3457  50686  12-24-410-001-0000  7449 W CORNELIA AVE        2FM   
+3534  65875  12-24-208-047-0000    3936 N HARLEM AVE        2FM   
+4859  50630  13-18-409-081-0000  4015 N OAK PARK AVE        2FM   
+8841  65808  12-24-208-041-0000    3948 N HARLEM AVE        2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+2403   Owned by City                 NaN                 NaN          NaN   
+3457   Owned by City          12/16/2011                 NaN          NaN   
+3534   Owned by City                 NaN                 NaN          NaN   
+4859   Owned by City          11/14/2008                 NaN          NaN   
+8841   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+2403                  NaN                  NaN  ...              NaN   
+3457                  NaN                  NaN  ...              NaN   
+3534                  NaN                  NaN  ...              NaN   
+4859                  NaN                  NaN  ...              NaN   
+8841                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+2403                   NaN          NaN              NaN   1131698.650   
+3457                   NaN          NaN              NaN   1125612.012   
+3534                   NaN          NaN              NaN   1127267.730   
+4859                   NaN          NaN              NaN   1130369.938   
+8841                   NaN          NaN              NaN   1127269.665   
+
+     Y Coordinate   Latitude  Longitude  \
+2403  1927788.688  41.958102 -87.791226   
+3457  1922273.476  41.943071 -87.813726   
+3534  1925373.370  41.951550 -87.807570   
+4859  1925997.491  41.953210 -87.796152   
+8841  1925313.380  41.951385 -87.807564   
+
+                                      Location VALUE PER SQFT  
+2403    (41.9581021872402, -87.79122559923007)            NaN  
+3457   (41.94307126810684, -87.81372567043339)            NaN  
+3534  (41.951550040308085, -87.80757006215798)            NaN  
+4859   (41.95320990853941, -87.79615179110174)            NaN  
+8841   (41.951385388585315, -87.8075643019857)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+MONT CLARE - NUMBER OF ROWS: 0
+Empty DataFrame
+Columns: [ID, PIN, Address, MANAGEMENT, Property Status, Date of Acquisition, Date of Disposition, Sales Status, Sale Offering Status, Sale Offering Reason, SQFT, SQFT (CITY), LAND VALUE, Ward, Community Area Number, COMMUNITY, Zoning Classification, Zip Code, Last Update, Application Use, Grouped Parcels, Application Deadline, Offer Round, Application URL, X Coordinate, Y Coordinate, Latitude, Longitude, Location, VALUE PER SQFT]
+Index: []
+
+[0 rows x 30 columns]
+================================================================================
+JEFFERSON PARK - NUMBER OF ROWS: 8
+          ID                 PIN               Address    MANAGEMENT  \
+2487   37497  13-11-403-059-0000     5150 W FOSTER AVE           2FM   
+6186    7460  13-09-318-009-0000        5430 W GALE ST           2FM   
+9487   51278  13-09-303-054-0000  5151 N MILWAUKEE AVE           2FM   
+12850   7629  13-33-408-001-0000    5175 N MONITOR AVE  DPD Planning   
+14300  67384  13-08-421-051-0000     5572 W EDMUNDS ST           NaN   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+2487    Owned by City                 NaN                 NaN          NaN   
+6186    Owned by City                 NaN                 NaN          NaN   
+9487    Owned by City          12/31/2002                 NaN          NaN   
+12850            Sold          10/09/1998          08/19/2021          NaN   
+14300  Not City Owned                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+2487                   NaN                  NaN  ...              NaN   
+6186                   NaN                  NaN  ...              NaN   
+9487                   NaN                  NaN  ...              NaN   
+12850                  NaN                  NaN  ...              NaN   
+14300                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+2487                    NaN          NaN              NaN   1152768.447   
+6186                    NaN          NaN              NaN   1138986.976   
+9487                    NaN          NaN              NaN   1138733.451   
+12850                   NaN          NaN              NaN   1136234.763   
+14300                   NaN          NaN              NaN   1138157.920   
+
+      Y Coordinate   Latitude  Longitude  \
+2487   1934009.333  41.974780 -87.713599   
+6186   1932319.474  41.970405 -87.764320   
+9487   1933407.156  41.973395 -87.765226   
+12850  1934188.242  41.975583 -87.774395   
+14300  1932369.593  41.970558 -87.767367   
+
+                                      Location VALUE PER SQFT  
+2487   (41.97478014524487, -87.71359935000261)            NaN  
+6186    (41.97040542422136, -87.7643200664321)            NaN  
+9487   (41.97339473211485, -87.76522578505164)            NaN  
+12850  (41.97558320548483, -87.77439545577577)            NaN  
+14300  (41.97055802404047, -87.76736738540197)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+PORTAGE PARK - NUMBER OF ROWS: 27
+         ID                 PIN                Address MANAGEMENT  \
+2735   7563  13-17-314-074-0000  6108 W IRVING PARK RD        2FM   
+3261   7561  13-17-314-072-0000  6114 W IRVING PARK RD        2FM   
+4646  65956  13-16-104-018-0000    5345 W LAWRENCE AVE        2FM   
+6096   7571  13-20-214-021-0000        5756 W GRACE ST        2FM   
+7070  65833  13-16-215-001-0000      4860 W WILSON AVE        2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+2735   Owned by City                 NaN                 NaN          NaN   
+3261   Owned by City                 NaN                 NaN          NaN   
+4646   Owned by City                 NaN                 NaN          NaN   
+6096   Owned by City                 NaN                 NaN          NaN   
+7070   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+2735                  NaN                  NaN  ...              NaN   
+3261                  NaN                  NaN  ...              NaN   
+4646                  NaN                  NaN  ...              NaN   
+6096                  NaN                  NaN  ...              NaN   
+7070                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+2735                   NaN          NaN              NaN   1134793.060   
+3261                   NaN          NaN              NaN   1134793.060   
+4646                   NaN          NaN              NaN   1139635.051   
+6096                   NaN          NaN              NaN   1137067.740   
+7070                   NaN          NaN              NaN   1143069.710   
+
+     Y Coordinate   Latitude  Longitude  \
+2735  1926048.730  41.953273 -87.779890   
+3261  1926048.730  41.953273 -87.779890   
+4646  1931205.499  41.967337 -87.761964   
+6096  1924773.817  41.949734 -87.771559   
+7070  1930505.670  41.965353 -87.749353   
+
+                                      Location VALUE PER SQFT  
+2735   (41.95327328443749, -87.77989054958111)            NaN  
+3261   (41.95327328443749, -87.77989054958111)            NaN  
+4646   (41.96733674284725, -87.76196433566031)            NaN  
+6096  (41.949734181906074, -87.77155922801848)            NaN  
+7070  (41.965352808080546, -87.74935285746596)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+IRVING PARK - NUMBER OF ROWS: 10
+         ID                 PIN                Address MANAGEMENT  \
+4394  51202  13-15-103-005-0000    4609 W LAWRENCE AVE        2FM   
+5245  51295  13-15-103-004-0000    4611 W LAWRENCE AVE        2FM   
+6207   7551  13-15-103-034-0000    4613 W LAWRENCE AVE        2FM   
+9609  51039  13-15-103-007-0000    4603 W LAWRENCE AVE        2FM   
+9623   7584  13-24-100-005-0000  3143 W IRVING PARK RD        NaN   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+4394   Owned by City          12/18/1958                 NaN          NaN   
+5245   Owned by City          12/18/1958                 NaN          NaN   
+6207   Owned by City                 NaN                 NaN          NaN   
+9609   Owned by City          12/18/1958                 NaN          NaN   
+9623            Sold                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+4394                  NaN                  NaN  ...              NaN   
+5245                  NaN                  NaN  ...              NaN   
+6207                  NaN                  NaN  ...              NaN   
+9609                  NaN                  NaN  ...              NaN   
+9623                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+4394                   NaN          NaN              NaN    1144717.18   
+5245                   NaN          NaN              NaN    1144692.07   
+6207                   NaN          NaN              NaN    1144670.47   
+9609                   NaN          NaN              NaN    1144767.38   
+9623                   NaN          NaN              NaN    1154550.50   
+
+     Y Coordinate   Latitude  Longitude  \
+4394  1931410.995  41.967806 -87.743273   
+5245  1931410.450  41.967805 -87.743365   
+6207  1931409.990  41.967804 -87.743444   
+9609  1931412.080  41.967808 -87.743088   
+9623  1926310.040  41.953617 -87.707253   
+
+                                     Location VALUE PER SQFT  
+4394  (41.96780611917023, -87.74327248973066)            NaN  
+5245  (41.967805097353924, -87.7433648330208)            NaN  
+6207  (41.967804243378005, -87.7434442668847)            NaN  
+9609  (41.96780814686627, -87.74308787976643)            NaN  
+9623  (41.95361724907631, -87.70725302632265)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+FOREST GLEN - NUMBER OF ROWS: 6
+          ID                 PIN            Address MANAGEMENT  \
+6662   51112  13-04-103-001-0000   5331 W DEVON AVE        2FM   
+12982  66030  10-33-325-026-0000  6430 N LEHIGH AVE        2FM   
+14374   7515  13-04-103-002-0000   5327 W DEVON AVE        2FM   
+16249   7517  13-04-103-004-0000   5321 W DEVON AVE        2FM   
+17890   7516  13-04-103-003-0000   5325 W DEVON AVE        2FM   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+6662    Owned by City          12/31/2003                 NaN          NaN   
+12982   Owned by City                 NaN                 NaN          NaN   
+14374   Owned by City                 NaN                 NaN          NaN   
+16249   Owned by City                 NaN                 NaN          NaN   
+17890   Owned by City                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+6662                   NaN                  NaN  ...              NaN   
+12982                  NaN                  NaN  ...              NaN   
+14374                  NaN                  NaN  ...              NaN   
+16249                  NaN                  NaN  ...              NaN   
+17890                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+6662                    NaN          NaN              NaN   1139501.468   
+12982                   NaN          NaN              NaN   1138317.866   
+14374                   NaN          NaN              NaN   1139545.749   
+16249                   NaN          NaN              NaN   1139545.749   
+17890                   NaN          NaN              NaN   1139545.749   
+
+      Y Coordinate   Latitude  Longitude  \
+6662   1942008.319  41.996983 -87.762191   
+12982  1942427.322  41.998154 -87.766535   
+14374  1942010.731  41.996989 -87.762028   
+16249  1942010.731  41.996989 -87.762028   
+17890  1942010.731  41.996989 -87.762028   
+
+                                      Location VALUE PER SQFT  
+6662   (41.99698299109366, -87.76219064785148)            NaN  
+12982   (41.99815434875072, -87.7665345013366)            NaN  
+14374   (41.9969887997599, -87.76202769444863)            NaN  
+16249   (41.9969887997599, -87.76202769444863)            NaN  
+17890   (41.9969887997599, -87.76202769444863)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+NORTH PARK - NUMBER OF ROWS: 4
+          ID                 PIN              Address     MANAGEMENT  \
+16139  35092  13-11-403-002-0000    3415 W FOSTER AVE            2FM   
+17147  37496  13-11-403-058-0000    3411 W FOSTER AVE            2FM   
+17566  67665  13-02-300-010-8001  3601 W PETERSON AVE  Park District   
+19176  35093  13-11-403-003-0000    3413 W FOSTER AVE            2FM   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+16139   Owned by City                 NaN                 NaN          NaN   
+17147   Owned by City                 NaN                 NaN          NaN   
+17566   Owned by City                 NaN                 NaN          NaN   
+19176   Owned by City                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+16139                  NaN                  NaN  ...              NaN   
+17147                  NaN                  NaN  ...              NaN   
+17566                  NaN                  NaN  ...              NaN   
+19176                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+16139                   NaN          NaN              NaN   1152579.212   
+17147                   NaN          NaN              NaN   1152641.733   
+17566                   NaN          NaN              NaN   1151387.271   
+19176                   NaN          NaN              NaN   1152616.723   
+
+      Y Coordinate   Latitude  Longitude  \
+16139  1934228.943  41.975386 -87.714289   
+17147  1934230.497  41.975389 -87.714059   
+17566  1939538.538  41.989980 -87.718532   
+19176  1934229.879  41.975388 -87.714151   
+
+                                       Location VALUE PER SQFT  
+16139    (41.9753865209627, -87.71428939490153)            NaN  
+17147  (41.975389546685214, -87.71405944077722)            NaN  
+17566   (41.98997991280919, -87.71853245602321)            NaN  
+19176   (41.97538834504694, -87.71415142679334)            NaN  
+
+[4 rows x 30 columns]
+================================================================================
+ALBANY PARK - NUMBER OF ROWS: 55
+         ID                 PIN                Address      MANAGEMENT  \
+854   47531  13-12-316-010-0000  4827 N SACRAMENTO AVE  DPD Open Space   
+872    7531  13-14-114-001-0000     4561 N HARDING AVE  DPD Open Space   
+1572   7543  13-14-228-026-0000      4430 N KEDZIE AVE             2FM   
+2416  36576  13-15-207-052-0000      4654 N PULASKI RD             2FM   
+2748  36586  13-15-222-022-0000      4614 N PULASKI RD             2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+854             Sold          07/28/2009          06/06/2024          NaN   
+872             Sold          12/21/2006          10/17/2023          NaN   
+1572   Owned by City                 NaN                 NaN          NaN   
+2416   Owned by City                 NaN                 NaN          NaN   
+2748   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+854                   NaN                  NaN  ...              NaN   
+872                   NaN                  NaN  ...              NaN   
+1572                  NaN                  NaN  ...              NaN   
+2416                  NaN                  NaN  ...              NaN   
+2748                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+854                    NaN          NaN              NaN   1155560.870   
+872                    NaN          NaN              NaN   1149271.748   
+1572                   NaN          NaN              NaN   1154154.105   
+2416                   NaN          NaN              NaN   1148783.985   
+2748                   NaN          NaN              NaN   1148797.875   
+
+     Y Coordinate   Latitude  Longitude  \
+854   1932162.680  41.969657 -87.703381   
+872   1930246.007  41.964522 -87.726556   
+1572  1929410.460  41.962133 -87.708627   
+2416  1930961.219  41.966494 -87.728331   
+2748  1930468.370  41.965141 -87.728292   
+
+                                     Location VALUE PER SQFT  
+854   (41.96965693319547, -87.70338061911002)            NaN  
+872   (41.96452201256802, -87.72655592215526)            NaN  
+1572   (41.9621329397683, -87.70862713144243)            NaN  
+2416  (41.96649407079788, -87.72833074026242)            NaN  
+2748  (41.965141390255674, -87.7282924639771)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+LINCOLN SQUARE - NUMBER OF ROWS: 53
+         ID                 PIN              Address   MANAGEMENT  \
+2995  65777  14-18-105-023-0000  2040 W LAWRENCE AVE          2FM   
+3331  65757  14-18-130-004-0000    4625 N LEAVITT ST          2FM   
+3590  50762  13-12-215-024-0000   5400 N LINCOLN AVE          2FM   
+4715  65710  14-18-110-008-0000    2302 W LELAND AVE  Revenue Lot   
+5041  36944  13-12-215-023-0000   5414 N LINCOLN AVE          2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+2995   Owned by City                 NaN                 NaN          NaN   
+3331   Owned by City                 NaN                 NaN          NaN   
+3590   Owned by City          07/29/2008                 NaN          NaN   
+4715   Owned by City                 NaN                 NaN          NaN   
+5041   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+2995                  NaN                  NaN  ...              NaN   
+3331                  NaN                  NaN  ...              NaN   
+3590                  NaN                  NaN  ...              NaN   
+4715                  NaN                  NaN  ...              NaN   
+5041                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+2995                   NaN          NaN              NaN   1161920.341   
+3331                   NaN          NaN              NaN   1160831.543   
+3590                   NaN          NaN              NaN   1158340.898   
+4715                   NaN          NaN              NaN   1159789.417   
+5041                   NaN          NaN              NaN   1158331.943   
+
+     Y Coordinate   Latitude  Longitude  \
+2995  1931776.063  41.968465 -87.680008   
+3331  1929487.046  41.962207 -87.684075   
+3590  1935834.791  41.979677 -87.693057   
+4715  1931184.620  41.966887 -87.687859   
+5041  1935984.265  41.980087 -87.693086   
+
+                                      Location VALUE PER SQFT  
+2995  (41.968465344604155, -87.68000754371566)            NaN  
+3331    (41.96220688365755, -87.6840747784196)            NaN  
+3590   (41.97967683933255, -87.69305745586104)            NaN  
+4715   (41.96688671808418, -87.68785923549868)            NaN  
+5041    (41.98008718407817, -87.6930862815137)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+NORTH CENTER - NUMBER OF ROWS: 14
+         ID                 PIN                Address      MANAGEMENT  \
+3240   7906  14-18-323-011-0000  2328 W IRVING PARK RD  DPD Open Space   
+3525   7940  14-19-211-010-0000       3811 N DAMEN AVE             2FM   
+4025   7910  14-19-209-018-0000     3848 N LINCOLN AVE     Revenue Lot   
+5379  65913  13-24-407-007-0000     2500 W BELMONT AVE             2FM   
+5882   7941  14-19-211-035-0000       3809 N DAMEN AVE             2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+3240   Owned by City                 NaN                 NaN          NaN   
+3525   Owned by City                 NaN                 NaN          NaN   
+4025   Owned by City                 NaN                 NaN          NaN   
+5379   Owned by City                 NaN                 NaN          NaN   
+5882   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+3240                  NaN                  NaN  ...              NaN   
+3525                  NaN                  NaN  ...              NaN   
+4025                  NaN                  NaN  ...              NaN   
+5379                  NaN                  NaN  ...              NaN   
+5882                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+3240                   NaN          NaN              NaN   1159992.516   
+3525                   NaN          NaN              NaN   1162432.610   
+4025                   NaN          NaN              NaN   1162667.219   
+5379                   NaN          NaN              NaN   1159709.760   
+5882                   NaN          NaN              NaN   1162430.235   
+
+     Y Coordinate   Latitude  Longitude  \
+3240  1926862.887  41.955024 -87.687232   
+3525  1925288.111  41.950651 -87.678306   
+4025  1925677.329  41.951715 -87.677433   
+5379  1921491.935  41.940291 -87.688420   
+5882  1925367.233  41.950868 -87.678313   
+
+                                     Location VALUE PER SQFT  
+3240   (41.95502345412796, -87.6872322840471)            NaN  
+3525  (41.95065135739417, -87.67830631373255)            NaN  
+4025   (41.95171446845197, -87.6774329610176)            NaN  
+5379  (41.94029109101276, -87.68842031170566)            NaN  
+5882  (41.95086852353968, -87.67831282369148)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+UPTOWN - NUMBER OF ROWS: 26
+         ID                 PIN              Address     MANAGEMENT  \
+2485   7882  14-17-412-005-0000      919 W BUENA AVE            2FM   
+3115   7756  14-08-401-006-0000     1062 W WINONA ST  Park District   
+4446   7869  14-17-221-004-0000     849 W WILSON AVE            2FM   
+5142  59465  14-08-414-042-0000  1130 W LAWRENCE AVE    Revenue Lot   
+6551   7867  14-17-221-002-0000     853 W WILSON AVE            2FM   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+2485   Owned by City                 NaN                 NaN          NaN   
+3115   Owned by City                 NaN                 NaN          NaN   
+4446   Owned by City                 NaN                 NaN          NaN   
+5142          Leased                 NaN                 NaN          NaN   
+6551   Owned by City                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+2485                  NaN                  NaN  ...              NaN   
+3115                  NaN                  NaN  ...              NaN   
+4446                  NaN                  NaN  ...              NaN   
+5142                  NaN                  NaN  ...              NaN   
+6551                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+2485                   NaN          NaN              NaN   1169061.651   
+3115                   NaN          NaN              NaN   1168019.781   
+4446                   NaN          NaN              NaN   1169578.210   
+5142                   NaN          NaN              NaN   1167662.462   
+6551                   NaN          NaN              NaN   1169518.711   
+
+     Y Coordinate   Latitude  Longitude  \
+2485  1928074.725  41.958156 -87.653857   
+3115  1934371.615  41.975458 -87.657505   
+4446  1930652.604  41.965219 -87.651883   
+5142  1932234.783  41.969602 -87.658881   
+6551  1930650.924  41.965215 -87.652102   
+
+                                     Location VALUE PER SQFT  
+2485  (41.95815631909586, -87.65385733675392)            NaN  
+3115  (41.97545779864199, -87.65750500360514)            NaN  
+4446  (41.96521884548111, -87.65188292177159)            NaN  
+5142  (41.96960199377028, -87.65888084759578)            NaN  
+6551   (41.96521553464128, -87.6521017353301)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+LINCOLN PARK - NUMBER OF ROWS: 22
+         ID                 PIN              Address MANAGEMENT  \
+3094  59410  14-33-313-063-0000    1616 N BURLING ST        NaN   
+4064   8063  14-33-421-005-0000   1617 N SEDGWICK ST        NaN   
+4745  65716  14-33-303-058-0000   1948 N LARRABEE ST        2FM   
+4790  65877  14-33-303-059-0000   1944 N LARRABEE ST        2FM   
+4876   7969  14-30-302-008-0000  2762 N CLYBOURN AVE       CDOT   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+3094   Owned by City          11/19/1982                 NaN     Interest   
+4064            Sold                 NaN                 NaN          NaN   
+4745   Owned by City                 NaN                 NaN          NaN   
+4790   Owned by City                 NaN                 NaN          NaN   
+4876  Not City Owned                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+3094                  NaN                  NaN  ...              NaN   
+4064                  NaN                  NaN  ...              NaN   
+4745                  NaN                  NaN  ...              NaN   
+4790                  NaN                  NaN  ...              NaN   
+4876                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+3094                   NaN          NaN              NaN   1170961.543   
+4064                   NaN          NaN              NaN   1173435.635   
+4745                   NaN          NaN              NaN   1171868.487   
+4790                   NaN          NaN              NaN   1171862.118   
+4876                   NaN          NaN              NaN   1162522.560   
+
+     Y Coordinate   Latitude  Longitude  \
+3094  1911078.233  41.911476 -87.647373   
+4064  1911161.400  41.911649 -87.638281   
+4745  1913405.153  41.917841 -87.643972   
+4790  1913371.336  41.917748 -87.643997   
+4876  1918414.687  41.931788 -87.678169   
+
+                                     Location VALUE PER SQFT  
+3094  (41.91147567409019, -87.64737265826714)            NaN  
+4064  (41.91164923128203, -87.63828124304045)            NaN  
+4745  (41.91784090709977, -87.64397215440053)            NaN  
+4790   (41.91774825350436, -87.6439965523186)            NaN  
+4876  (41.93178840613819, -87.67816877574923)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+NEAR NORTH SIDE - NUMBER OF ROWS: 113
+         ID                 PIN             Address MANAGEMENT  \
+304   69933  17-11-200-001-0000     703 E GRAND AVE        NaN   
+959   34739  17-04-303-012-0000  1159 N LARRABEE ST        2FM   
+2376  65876  17-04-415-015-0000   1044 N ORLEANS ST      Other   
+2425  66521  17-04-420-011-0000        318 W OAK ST        NaN   
+2598  67132  17-04-401-004-0000   1145 N ORLEANS ST        NaN   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+304    Owned by City          05/17/2010                 NaN          NaN   
+959    Owned by City                 NaN                 NaN          NaN   
+2376   Owned by City                 NaN                 NaN          NaN   
+2425            Sold                 NaN          02/23/1989          NaN   
+2598  Not City Owned                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+304                   NaN                  NaN  ...              NaN   
+959                   NaN                  NaN  ...              NaN   
+2376                  NaN                  NaN  ...              NaN   
+2425                  NaN                  NaN  ...              NaN   
+2598                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+304                    NaN          NaN              NaN   1181341.238   
+959                    NaN          NaN              NaN   1172014.807   
+2376                   NaN          NaN              NaN   1173627.910   
+2425                   NaN          NaN              NaN   1173939.740   
+2598                   NaN          NaN              NaN   1173748.151   
+
+     Y Coordinate   Latitude  Longitude  \
+304   1904077.150  41.892030 -87.609459   
+959   1908066.132  41.903187 -87.643592   
+2376  1907608.420  41.901895 -87.637681   
+2425  1907197.193  41.900760 -87.636548   
+2598  1908163.113  41.903415 -87.637223   
+
+                                      Location VALUE PER SQFT  
+304    (41.89203032785945, -87.60945851866946)            NaN  
+959    (41.90318712763028, -87.64359231378475)            NaN  
+2376  (41.901895398151886, -87.63768074536897)            NaN  
+2425   (41.90076002514769, -87.63654763136167)            NaN  
+2598   (41.90341482866682, -87.63722255494048)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+WEST ELSDON - NUMBER OF ROWS: 2
+          ID                 PIN         Address MANAGEMENT Property Status  \
+7765   35631  20-18-207-002-0000  4259 W 55TH ST        NaN   Owned by City   
+16470  15403  19-11-331-035-0000  3720 W 55TH ST        2FM   Owned by City   
+
+      Date of Acquisition Date of Disposition Sales Status  \
+7765                  NaN                 NaN     Interest   
+16470                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+7765                   NaN                  NaN  ...              NaN   
+16470                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+7765                    NaN          NaN              NaN   1148651.480   
+16470                   NaN          NaN              NaN   1152401.118   
+
+      Y Coordinate   Latitude  Longitude  \
+7765   1867746.229  41.793028 -87.730451   
+16470  1867974.099  41.793580 -87.716695   
+
+                                      Location VALUE PER SQFT  
+7765   (41.79302753827804, -87.73045069907748)            NaN  
+16470  (41.79357986649745, -87.71669502908901)            NaN  
+
+[2 rows x 30 columns]
+================================================================================
+WEST LAWN - NUMBER OF ROWS: 19
+         ID                 PIN         Address MANAGEMENT Property Status  \
+3423  35040  19-14-303-006-0000  3643 W 59TH ST        2FM   Owned by City   
+6487  66017  19-15-430-033-0000  4014 W 63RD ST        2FM   Owned by City   
+7150  66178  19-15-430-034-0000  4012 W 63RD ST        2FM   Owned by City   
+8026  35037  19-14-303-003-0000  3653 W 59TH ST        2FM   Owned by City   
+8368  35045  19-14-303-011-0000  3619 W 59TH ST        2FM   Owned by City   
+
+     Date of Acquisition Date of Disposition Sales Status  \
+3423                 NaN                 NaN          NaN   
+6487                 NaN                 NaN          NaN   
+7150                 NaN                 NaN          NaN   
+8026                 NaN                 NaN          NaN   
+8368                 NaN                 NaN          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+3423                  NaN                  NaN  ...              NaN   
+6487                  NaN                  NaN  ...              NaN   
+7150                  NaN                  NaN  ...              NaN   
+8026                  NaN                  NaN  ...              NaN   
+8368                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+3423                   NaN          NaN              NaN    1152817.08   
+6487                   NaN          NaN              NaN    1150497.81   
+7150                   NaN          NaN              NaN    1150497.81   
+8026                   NaN          NaN              NaN    1152817.08   
+8368                   NaN          NaN              NaN    1152817.08   
+
+     Y Coordinate   Latitude  Longitude  \
+3423  1865140.230  41.785795 -87.715244   
+6487  1862617.175  41.778917 -87.723814   
+7150  1862617.175  41.778917 -87.723814   
+8026  1865140.230  41.785795 -87.715244   
+8368  1865140.230  41.785795 -87.715244   
+
+                                      Location VALUE PER SQFT  
+3423   (41.78579510996224, -87.71524442152764)            NaN  
+6487  (41.778916887425225, -87.72381365215102)            NaN  
+7150  (41.778916887425225, -87.72381365215102)            NaN  
+8026   (41.78579510996224, -87.71524442152764)            NaN  
+8368   (41.78579510996224, -87.71524442152764)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+MOUNT GREENWOOD - NUMBER OF ROWS: 4
+          ID                 PIN             Address MANAGEMENT  \
+4177   65751  24-14-423-066-0000     3449 W 108TH ST        2FM   
+5714   24789  24-13-309-076-0000     3116 W 111TH ST        2FM   
+9413   24792  24-14-423-019-0000  11010 S KEDZIE AVE        2FM   
+12188  24793  24-14-423-020-0000  11012 S KEDZIE AVE        2FM   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+4177    Owned by City                 NaN                 NaN          NaN   
+5714    Owned by City                 NaN                 NaN          NaN   
+9413    Owned by City                 NaN                 NaN          NaN   
+12188   Owned by City                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+4177                   NaN                  NaN  ...              NaN   
+5714                   NaN                  NaN  ...              NaN   
+9413                   NaN                  NaN  ...              NaN   
+12188                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+4177                    NaN          NaN              NaN   1155069.618   
+5714                    NaN          NaN              NaN   1157459.645   
+9413                    NaN          NaN              NaN   1156885.305   
+12188                   NaN          NaN              NaN   1156886.161   
+
+      Y Coordinate   Latitude  Longitude  \
+4177   1832593.980  41.696438 -87.707853   
+5714   1830938.012  41.691846 -87.699146   
+9413   1831349.320  41.692986 -87.701238   
+12188  1831324.329  41.692917 -87.701236   
+
+                                       Location VALUE PER SQFT  
+4177   (41.696437989228514, -87.70785278814836)            NaN  
+5714   (41.691845740398605, -87.69914651440384)            NaN  
+9413    (41.69298603190631, -87.70123821860024)            NaN  
+12188  (41.692917436761114, -87.70123575916256)            NaN  
+
+[4 rows x 30 columns]
+================================================================================
+BEVERLY - NUMBER OF ROWS: 43
+         ID                 PIN                Address  \
+2889  65937  25-06-422-028-0000    9455 S PLEASANT AVE   
+3241  65871  25-06-421-026-0000  9444 S WINCHESTER AVE   
+3530  62068  25-07-105-001-0000         2151 W 95TH ST   
+4047  62075  25-07-105-002-0000         2119 W 95TH ST   
+4293  24313  25-07-105-009-0000         2103 W 95TH ST   
+
+                    MANAGEMENT Property Status Date of Acquisition  \
+2889                       2FM   Owned by City                 NaN   
+3241                       2FM   Owned by City                 NaN   
+3530  DPD Business Development            Sold                 NaN   
+4047  DPD Business Development            Sold                 NaN   
+4293  DPD Business Development            Sold                 NaN   
+
+     Date of Disposition Sales Status Sale Offering Status  \
+2889                 NaN          NaN                  NaN   
+3241                 NaN          NaN                  NaN   
+3530          05/25/2017          NaN                  NaN   
+4047          05/25/2017          NaN                  NaN   
+4293          10/27/2016          NaN                  NaN   
+
+     Sale Offering Reason  ...  Grouped Parcels  Application Deadline  \
+2889                  NaN  ...              NaN                   NaN   
+3241                  NaN  ...              NaN                   NaN   
+3530                  NaN  ...              NaN                   NaN   
+4047                  NaN  ...              NaN                   NaN   
+4293                  NaN  ...              NaN                   NaN   
+
+      Offer Round  Application URL  X Coordinate Y Coordinate   Latitude  \
+2889          NaN              NaN   1165443.570  1841695.783  41.721202   
+3241          NaN              NaN   1164891.375  1841813.080  41.721535   
+3530          NaN              NaN   1163747.200  1841509.131  41.720725   
+4047          NaN              NaN   1163747.200  1841509.131  41.720725   
+4293          NaN              NaN   1163956.710  1841514.515  41.720736   
+
+      Longitude                                 Location VALUE PER SQFT  
+2889 -87.669613  (41.72120181669669, -87.66961259464843)            NaN  
+3241 -87.671632    (41.7215353606737, -87.6716318766766)            NaN  
+3530 -87.675831   (41.72072533380796, -87.6758313015656)            NaN  
+4047 -87.675831   (41.72072533380796, -87.6758313015656)            NaN  
+4293 -87.675064  (41.72073571414671, -87.67506376247447)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+HYDE PARK - NUMBER OF ROWS: 10
+          ID                 PIN                    Address      MANAGEMENT  \
+3176   68374  20-14-223-037-0000          5709 S HARPER AVE  DPD Open Space   
+4240   66102  20-11-331-026-0000      5483 S UNIVERSITY AVE             2FM   
+7282   69762  20-13-104-001-0000       5700 S LAKE SHORE DR   Park District   
+7812   18887  20-11-415-001-0000             1402 E 53RD ST             NaN   
+11150  18888  20-11-419-041-0000  5330 S LAKE PARK AVE WEST             NaN   
+
+      Property Status Date of Acquisition Date of Disposition Sales Status  \
+3176    Owned by City          05/16/1901                 NaN          NaN   
+4240    Owned by City                 NaN                 NaN          NaN   
+7282    Owned by City          06/05/2019                 NaN          NaN   
+7812             Sold          05/11/1987          08/29/1991          NaN   
+11150  Not City Owned                 NaN                 NaN          NaN   
+
+      Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+3176                   NaN                  NaN  ...              NaN   
+4240                   NaN                  NaN  ...              NaN   
+7282                   NaN                  NaN  ...              NaN   
+7812                   NaN                  NaN  ...              NaN   
+11150                  NaN                  NaN  ...              NaN   
+
+       Application Deadline  Offer Round  Application URL  X Coordinate  \
+3176                    NaN          NaN              NaN   1187309.622   
+4240                    NaN          NaN              NaN   1184860.728   
+7282                    NaN          NaN              NaN   1189643.311   
+7812                    NaN          NaN              NaN   1186010.702   
+11150                   NaN          NaN              NaN   1187504.721   
+
+      Y Coordinate   Latitude  Longitude  \
+3176   1867353.777  41.791119 -87.588709   
+4240   1868940.008  41.795530 -87.597639   
+7282   1867483.816  41.791420 -87.580148   
+7812   1870279.350  41.799178 -87.593379   
+11150  1870075.585  41.798583 -87.587907   
+
+                                       Location VALUE PER SQFT  
+3176   (41.791119230167794, -87.58870893193807)            NaN  
+4240   (41.795529829790254, -87.59763858841309)            NaN  
+7282    (41.79142028209799, -87.58014776868883)            NaN  
+7812    (41.79917800228733, -87.59337937854052)            NaN  
+11150   (41.79858343346312, -87.58790701569264)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
+CALUMET HEIGHTS - NUMBER OF ROWS: 32
+         ID                 PIN                   Address MANAGEMENT  \
+420   38011  25-02-417-015-0000         9322 S HARPER AVE        NaN   
+451   35514  26-06-320-038-0000            2727 E 93RD ST        DOH   
+653   24866  25-01-409-028-0000          9230 S CLYDE AVE        DOH   
+2583  62135  25-02-215-030-0000   8828 S STONY ISLAND AVE        2FM   
+4090  24999  26-06-400-030-0000  9200 S SOUTH CHICAGO AVE        NaN   
+
+     Property Status Date of Acquisition Date of Disposition Sales Status  \
+420    Owned by City          03/03/2006                 NaN     Interest   
+451    Owned by City          04/19/2005                 NaN          NaN   
+653    Owned by City          03/19/1991                 NaN          NaN   
+2583            Sold          03/17/1983          03/18/2019          NaN   
+4090            Sold                 NaN          04/26/1999          NaN   
+
+     Sale Offering Status Sale Offering Reason  ...  Grouped Parcels  \
+420                   NaN                  NaN  ...              NaN   
+451                   NaN                  NaN  ...              NaN   
+653                   NaN                  NaN  ...              NaN   
+2583                  NaN                  NaN  ...              NaN   
+4090                  NaN                  NaN  ...              NaN   
+
+      Application Deadline  Offer Round  Application URL  X Coordinate  \
+420                    NaN          NaN              NaN   1187983.230   
+451                    NaN          NaN              NaN   1196193.330   
+653                    NaN          NaN              NaN   1191694.560   
+2583                   NaN          NaN              NaN   1188233.540   
+4090                   NaN          NaN              NaN   1197120.421   
+
+     Y Coordinate   Latitude  Longitude  \
+420   1843343.450  41.725217 -87.587003   
+451   1843721.350  41.726054 -87.556917   
+653   1844032.330  41.727018 -87.573386   
+2583  1846648.310  41.734280 -87.585981   
+4090  1844426.175  41.727966 -87.553498   
+
+                                      Location VALUE PER SQFT  
+420    (41.72521667841264, -87.58700278915249)            NaN  
+451    (41.726054403691975, -87.5569170718621)            NaN  
+653      (41.72701793015005, -87.573386037618)            NaN  
+2583  (41.734279598665765, -87.58598080191953)            NaN  
+4090  (41.727965505291735, -87.55349775338713)            NaN  
+
+[5 rows x 30 columns]
+================================================================================
